@@ -1,8 +1,4 @@
-<h1 align="center">Hola, soy Enrique Such 👋</h1>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=800&color=20C65A&center=true&vCenter=true&width=520&lines=IA+aplicada;Desarrollo+full-stack;Producto+digital" alt="IA aplicada · Desarrollo full-stack · Producto digital" />
-</p>
+<h1 align="center">Hola, soy Enrique Such</h1>
 
 <p align="center">
   <a href="https://quique-such.github.io/portafolio/"><img src="https://img.shields.io/badge/Portfolio-20c65a?style=for-the-badge&logo=astro&logoColor=white" alt="Portfolio" /></a>
@@ -14,9 +10,9 @@ Graduado en Tecnología Digital y Multimedia (UPV), con un TFG sobre IA generati
 
 ## Ahora
 
-- 💼 Trainee de Product & Tech en **Rankia**: aplicaciones web internas, servicios de backend y herramientas de IA generativa.
-- 🌍 Parte del Máster en Inteligencia Artificial de la **Università di Bologna** cursada como Erasmus+.
-- 🎓 **TFG**: generación de contenido multimodal (imagen, gráficos, audio, vídeo y transcripciones) con modelos open source autoalojados.
+- Trainee de Product & Tech en **Rankia**: aplicaciones web internas, servicios de backend y herramientas de IA generativa.
+- Erasmus+ en el Máster en Inteligencia Artificial de la **Università di Bologna**.
+- **TFG**: generación de imagen, gráficos, audio, vídeo y transcripciones con modelos open source autoalojados, un 99,8 % más barata que con APIs comerciales.
 
 ## Stack
 
@@ -37,7 +33,8 @@ Graduado en Tecnología Digital y Multimedia (UPV), con un TFG sobre IA generati
 | Proyecto | Qué es | Tecnologías |
 |---|---|---|
 | [Portfolio](https://github.com/quique-such/portafolio) | Mi web personal, bilingüe ([verla](https://quique-such.github.io/portafolio/)) | Astro, Tailwind |
-| [Detección de señales de tráfico](https://github.com/quique-such/deteccion-senales-trafico-yolov8) | Visión artificial en tiempo real | Python, YOLOv8, OpenCV |
+| [Pantalla para Google Nest Hub](https://github.com/quique-such/nest-hub) | Hora, tiempo, calendario y alarma en el Google Nest Hub, enviados desde un Mac ([demo](https://quique-such.github.io/nest-hub/)) | JavaScript, Swift, Shell |
+| [Detección de señales de tráfico](https://github.com/quique-such/deteccion-senales-trafico-yolov8) | Visión artificial en tiempo real, con un mAP@0.5 de 0,894 | Python, YOLOv8, OpenCV |
 | [Redes bayesianas](https://github.com/quique-such/redes-bayesianas-prediccion) | Predicción de notas a partir de hábitos de estudio | Python, pgmpy |
 | [Machine Learning desde cero](https://github.com/quique-such/machine-learning-desde-cero) | Descenso de gradiente, regresión logística y PCA sin librerías de alto nivel | Python, NumPy |
 | [Sistema cifrado RSA/AES](https://github.com/quique-such/sistema-cifrado-rsa-aes) | Cliente-servidor con firma digital y servidor de licencias | Python |
