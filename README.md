@@ -11,8 +11,8 @@ Graduado en Tecnología Digital y Multimedia (UPV), con un TFG sobre IA generati
 ## Ahora
 
 - Trainee de Product & Tech en **Rankia**: aplicaciones web internas, servicios de backend y herramientas de IA generativa.
-- Parte del Máster en Inteligencia Artificial de la **Università di Bologna** cursada como Erasmus+.
-- **TFG**, calificado con Matrícula de Honor: generación de contenido multimodal (imagen, gráficos, audio, vídeo y transcripciones) con modelos open source autoalojados, con un coste un 99,8 % menor que el de las APIs comerciales.
+- Erasmus+ en el Máster en Inteligencia Artificial de la **Università di Bologna**.
+- **TFG**: generación de imagen, gráficos, audio, vídeo y transcripciones con modelos open source autoalojados, un 99,8 % más barata que con APIs comerciales.
 
 ## Stack
 
@@ -33,7 +33,7 @@ Graduado en Tecnología Digital y Multimedia (UPV), con un TFG sobre IA generati
 | Proyecto | Qué es | Tecnologías |
 |---|---|---|
 | [Portfolio](https://github.com/quique-such/portafolio) | Mi web personal, bilingüe ([verla](https://quique-such.github.io/portafolio/)) | Astro, Tailwind |
-| [Pantalla para Nest Hub](https://github.com/quique-such/nest-hub) | Hora, tiempo, calendario y alarma en el Google Nest Hub, enviados desde un Mac ([demo](https://quique-such.github.io/nest-hub/)) | JavaScript, Swift, Shell |
+| [Pantalla para Google Nest Hub](https://github.com/quique-such/nest-hub) | Hora, tiempo, calendario y alarma en el Google Nest Hub, enviados desde un Mac ([demo](https://quique-such.github.io/nest-hub/)) | JavaScript, Swift, Shell |
 | [Detección de señales de tráfico](https://github.com/quique-such/deteccion-senales-trafico-yolov8) | Visión artificial en tiempo real, con un mAP@0.5 de 0,894 | Python, YOLOv8, OpenCV |
 | [Redes bayesianas](https://github.com/quique-such/redes-bayesianas-prediccion) | Predicción de notas a partir de hábitos de estudio | Python, pgmpy |
 | [Machine Learning desde cero](https://github.com/quique-such/machine-learning-desde-cero) | Descenso de gradiente, regresión logística y PCA sin librerías de alto nivel | Python, NumPy |
