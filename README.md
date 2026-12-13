@@ -1,8 +1,8 @@
 # Hola, soy Enrique Such
 
-Más en mi [portfolio](https://quique-such.github.io/portafolio/), en [LinkedIn](https://www.linkedin.com/in/enrique-such-andreu) o por [email](mailto:quiquesuchandreu@gmail.com).
-
 Graduado en Tecnología Digital y Multimedia (UPV), con un TFG sobre IA generativa calificado con Matrícula de Honor. Desarrollo software en producción en el equipo de Product & Tech de Rankia: IA aplicada, full-stack y producto.
+
+Puedes ver más en mi [portfolio](https://quique-such.github.io/portafolio/), escribirme por [email](mailto:quiquesuchandreu@gmail.com) o encontrarme en [LinkedIn](https://www.linkedin.com/in/enrique-such-andreu).
 
 ## Ahora
 
@@ -12,9 +12,7 @@ Graduado en Tecnología Digital y Multimedia (UPV), con un TFG sobre IA generati
 
 ## Stack
 
-- **Desarrollo:** Python, TypeScript, JavaScript, React, FastAPI, Next.js, PHP, WordPress y Java.
-- **IA, cloud y herramientas:** scikit-learn, OpenCV, Google Cloud, Firebase, Docker, GitHub Actions y Git.
-- **Creativas:** Blender, Unity, Arduino y Android Studio.
+Sobre todo Python y TypeScript, con React, FastAPI y SQL. En IA trabajo con LLMs, LangChain, OpenCV y scikit-learn, y despliego con Docker y Google Cloud. La lista completa está en el [portfolio](https://quique-such.github.io/portafolio/#skills).
 
 ## Proyectos
 
