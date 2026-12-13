@@ -1,10 +1,6 @@
-<h1 align="center">Hola, soy Enrique Such</h1>
+# Hola, soy Enrique Such
 
-<p align="center">
-  <a href="https://quique-such.github.io/portafolio/"><img src="https://img.shields.io/badge/Portfolio-20c65a?style=for-the-badge&logo=astro&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/enrique-such-andreu"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:quiquesuchandreu@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+Más en mi [portfolio](https://quique-such.github.io/portafolio/), en [LinkedIn](https://www.linkedin.com/in/enrique-such-andreu) o por [email](mailto:quiquesuchandreu@gmail.com).
 
 Graduado en Tecnología Digital y Multimedia (UPV), con un TFG sobre IA generativa calificado con Matrícula de Honor. Desarrollo software en producción en el equipo de Product & Tech de Rankia: IA aplicada, full-stack y producto.
 
@@ -16,17 +12,9 @@ Graduado en Tecnología Digital y Multimedia (UPV), con un TFG sobre IA generati
 
 ## Stack
 
-**Desarrollo**
-
-[![Desarrollo](https://skillicons.dev/icons?i=py,ts,js,react,fastapi,nextjs,php,wordpress,java)](https://skillicons.dev)
-
-**IA, cloud y herramientas**
-
-[![IA, cloud y herramientas](https://skillicons.dev/icons?i=sklearn,opencv,gcp,firebase,docker,githubactions,git)](https://skillicons.dev)
-
-**Creativas**
-
-[![Creativas](https://skillicons.dev/icons?i=blender,unity,arduino,androidstudio)](https://skillicons.dev)
+- **Desarrollo:** Python, TypeScript, JavaScript, React, FastAPI, Next.js, PHP, WordPress y Java.
+- **IA, cloud y herramientas:** scikit-learn, OpenCV, Google Cloud, Firebase, Docker, GitHub Actions y Git.
+- **Creativas:** Blender, Unity, Arduino y Android Studio.
 
 ## Proyectos
 
