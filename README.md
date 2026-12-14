@@ -12,7 +12,19 @@ Puedes ver más en mi [portfolio](https://quique-such.github.io/portafolio/), es
 
 ## Stack
 
-Sobre todo Python y TypeScript, con React, FastAPI y SQL. En IA trabajo con LLMs, LangChain, OpenCV y scikit-learn, y despliego con Docker y Google Cloud. La lista completa está en el [portfolio](https://quique-such.github.io/portafolio/#skills).
+**Desarrollo**
+
+[![Desarrollo](https://skillicons.dev/icons?i=py,ts,js,react,fastapi,nextjs,php,wordpress,java)](https://skillicons.dev)
+
+**IA, cloud y herramientas**
+
+[![IA, cloud y herramientas](https://skillicons.dev/icons?i=sklearn,opencv,gcp,firebase,docker,githubactions,git)](https://skillicons.dev)
+
+**Creativas**
+
+[![Creativas](https://skillicons.dev/icons?i=blender,unity,arduino,androidstudio)](https://skillicons.dev)
+
+En IA también trabajo con LLMs, MCP, Claude Code y LangChain. La lista completa está en el [portfolio](https://quique-such.github.io/portafolio/#skills).
 
 ## Proyectos
 
