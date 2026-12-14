@@ -24,6 +24,8 @@ Puedes ver más en mi [portfolio](https://quique-such.github.io/portafolio/), es
 
 [![Creativas](https://skillicons.dev/icons?i=blender,unity,arduino,androidstudio)](https://skillicons.dev)
 
+En IA también trabajo con LLMs, MCP, Claude Code y LangChain. La lista completa está en el [portfolio](https://quique-such.github.io/portafolio/#skills).
+
 ## Proyectos
 
 | Proyecto | Qué es | Tecnologías |
