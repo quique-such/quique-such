@@ -31,6 +31,7 @@ En IA también trabajo con LLMs, MCP, Claude Code y LangChain. La lista completa
 | Proyecto | Qué es | Tecnologías |
 |---|---|---|
 | [Portfolio](https://github.com/quique-such/portafolio) | Mi web personal, bilingüe ([verla](https://quique-such.github.io/portafolio/)) | Astro, Tailwind |
+| [Mapacheck](https://github.com/quique-such/mapacheck) | Marca los países en los que has estado y míralos en un globo que gira ([probarlo](https://mapacheck.quique-such.workers.dev/)) | TypeScript, D3, Cloudflare Workers |
 | [Pantalla para Google Nest Hub](https://github.com/quique-such/nest-hub) | Hora, tiempo, calendario y alarma en el Google Nest Hub, enviados desde un Mac ([demo](https://quique-such.github.io/nest-hub/)) | JavaScript, Swift, Shell |
 | [Stockdle](https://github.com/quique-such/stockdle) | Juego diario: adivina la empresa cotizada por su gráfico ([jugar](https://quique-such.github.io/stockdle/)) | JavaScript, Astro, GitHub Actions |
 | [Detección de señales de tráfico](https://github.com/quique-such/deteccion-senales-trafico-yolov8) | En imagen y vídeo, con un mAP@0.5 de 0,894 | Python, YOLOv8, OpenCV |
